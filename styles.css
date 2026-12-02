@@ -1,3 +1,4 @@
+
 /* Global styles */
 body {
   margin: 0;
@@ -31,7 +32,7 @@ header {
   min-height: 250px;
   background-color: #176b9b;
   background-image:
-    url("1000393006.jpg"),
+    url("hvac-advertisement.jpg"),
     linear-gradient(135deg, #102b46, #176b9b, #258fc2);
   background-size: 100% auto, cover;
   background-position: center, center;
@@ -107,6 +108,8 @@ header a:hover {
 .service:hover {
   transform: translateY(-5px);
 }
+
+li {decoration:none;}
 
 /* Service pictures */
 .service img {
@@ -205,4 +208,44 @@ footer {
     background-position: center, center;
     background-repeat: no-repeat;
   }
+}
+
+/* Service Button */
+.service-btn {
+  display: inline-block;
+  background-color: #35b6ed;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.service-btn:hover {
+  background-color: #176b9b;
+  transform: translateY(-3px);
+}
+
+/* FAQ */
+#faq {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.faq-item {
+  background-color: #f2f7fa;
+  padding: 15px;
+  margin: 10px auto;
+  max-width: 600px;
+  border-radius: 8px;
+}
+
+.faq-item p {
+  display: none;
+}
+
+.faq-item p.show {
+  display: block;
+  margin-top: 10px;
 }
